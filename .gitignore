@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.pth
+checkpoints/
+data/
+*.csv
+*.zip
+.DS_Store
